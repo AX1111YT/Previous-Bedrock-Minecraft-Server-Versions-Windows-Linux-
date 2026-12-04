@@ -846,6 +846,8 @@
 
 * [1.26.70.26](https://minecraft.net/bedrockdedicatedserver/bin-win-preview/bedrock-server-1.26.70.26.zip)
 
+* [1.27.0.20](https://minecraft.net/bedrockdedicatedserver/bin-win-preview/bedrock-server-1.27.0.20.zip)
+
 <!-- WIN-PREVIEWS:END -->
 
 <a name="Linux-Servers"></a>
@@ -1673,6 +1675,8 @@
 * [1.26.70.24](https://minecraft.net/bedrockdedicatedserver/bin-linux-preview/bedrock-server-1.26.70.24.zip)
 
 * [1.26.70.26](https://minecraft.net/bedrockdedicatedserver/bin-linux-preview/bedrock-server-1.26.70.26.zip)
+
+* [1.27.0.20](https://minecraft.net/bedrockdedicatedserver/bin-linux-preview/bedrock-server-1.27.0.20.zip)
 
 <!-- LINUX-PREVIEWS:END -->
 
